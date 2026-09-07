@@ -1,0 +1,383 @@
+/* =========================
+   RESET
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+   ========================= */
+
+body {
+    font-family: Arial, sans-serif;
+
+    background-color: #f4f4f4;
+
+    color: #333;
+}
+
+
+/* =========================
+   HEADER
+   FLEXBOX
+   ========================= */
+
+header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background-color: #222;
+
+    padding: 20px 50px;
+}
+
+
+/* Logo */
+
+.logo {
+    color: white;
+
+    font-size: 24px;
+
+    font-weight: bold;
+}
+
+
+/* Navigation */
+
+nav {
+    display: flex;
+
+    gap: 25px;
+}
+
+
+/* Navigation links */
+
+nav a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 16px;
+}
+
+
+/* =========================
+   MAIN CONTENT
+   ========================= */
+
+main {
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 40px auto;
+}
+
+
+/* Main heading */
+
+h1 {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   BOOKING SECTION
+   CSS GRID
+   ========================= */
+
+.booking-container {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+
+    margin-bottom: 40px;
+}
+
+
+/* Booking Form and Summary */
+
+.booking-form,
+.booking-summary {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Section headings */
+
+.booking-form h2,
+.booking-summary h2 {
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   BOOKING FORM
+   ========================= */
+
+.booking-form form {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+/* Labels */
+
+.booking-form label {
+    margin-top: 12px;
+
+    margin-bottom: 6px;
+
+    font-weight: bold;
+}
+
+
+/* Input fields */
+
+.booking-form input {
+    padding: 11px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 15px;
+}
+
+
+/* Book button */
+
+.booking-form button {
+    margin-top: 20px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background-color: #222;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   BOOKING SUMMARY
+   ========================= */
+
+.booking-summary p {
+    margin-bottom: 15px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   TABLE SECTION
+   ========================= */
+
+.table-section {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Table heading */
+
+.table-section h2 {
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   TABLE SCROLLING
+   ========================= */
+
+.table-container {
+    overflow-x: auto;
+}
+
+
+/* Table */
+
+table {
+    width: 100%;
+
+    min-width: 700px;
+
+    border-collapse: collapse;
+}
+
+
+/* Table cells */
+
+th,
+td {
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+    text-align: left;
+}
+
+
+/* Table heading */
+
+th {
+    background-color: #eee;
+}
+
+
+/* ==================================================
+   TABLET RESPONSIVE DESIGN
+   Screen width: 768px or smaller
+   ================================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Header changes to vertical layout */
+
+    header {
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 20px;
+    }
+
+
+    /* Navigation stays in a row,
+       but can move to another line */
+
+    nav {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+
+    /* Booking form and summary
+       become one column */
+
+    .booking-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Reduce main width */
+
+    main {
+        width: 92%;
+    }
+
+}
+
+
+/* ==================================================
+   MOBILE RESPONSIVE DESIGN
+   Screen width: 480px or smaller
+   ================================================== */
+
+@media screen and (max-width: 480px) {
+
+    /* Header */
+
+    header {
+        padding: 15px;
+    }
+
+
+    /* Logo */
+
+    .logo {
+        font-size: 20px;
+    }
+
+
+    /* Navigation becomes vertical */
+
+    nav {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 10px;
+    }
+
+
+    /* Main content */
+
+    main {
+        width: 95%;
+
+        margin: 25px auto;
+    }
+
+
+    /* Main heading */
+
+    h1 {
+        font-size: 24px;
+
+        margin-bottom: 25px;
+    }
+
+
+    /* Booking form and summary */
+
+    .booking-form,
+    .booking-summary {
+        padding: 20px;
+    }
+
+
+    /* Table section */
+
+    .table-section {
+        padding: 20px;
+    }
+
+
+    /* Table cells */
+
+    th,
+    td {
+        padding: 8px;
+
+        white-space: nowrap;
+    }
+
+}

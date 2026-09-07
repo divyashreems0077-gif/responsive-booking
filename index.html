@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Booking Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- =========================
+         HEADER
+         ========================= -->
+
+    <header>
+
+        <div class="logo">
+            MyBooking
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Bookings</a>
+            <a href="#">Destinations</a>
+            <a href="#">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         MAIN CONTENT
+         ========================= -->
+
+    <main>
+
+        <h1>My Booking Website</h1>
+
+
+        <!-- =========================
+             BOOKING FORM + SUMMARY
+             ========================= -->
+
+        <section class="booking-container">
+
+
+            <!-- Booking Form -->
+
+            <div class="booking-form">
+
+                <h2>Booking Form</h2>
+
+                <form>
+
+                    <label for="name">
+                        Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                    >
+
+
+                    <label for="destination">
+                        Destination
+                    </label>
+
+                    <input
+                        type="text"
+                        id="destination"
+                        placeholder="Enter destination"
+                    >
+
+
+                    <label for="date">
+                        Travel Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="date"
+                    >
+
+
+                    <label for="persons">
+                        Number of Persons
+                    </label>
+
+                    <input
+                        type="number"
+                        id="persons"
+                        min="1"
+                        placeholder="Enter number"
+                    >
+
+
+                    <button type="submit">
+                        Book Now
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Booking Summary -->
+
+            <div class="booking-summary">
+
+                <h2>Booking Summary</h2>
+
+                <p>
+                    <strong>Name:</strong>
+                    Divya
+                </p>
+
+                <p>
+                    <strong>Destination:</strong>
+                    Bengaluru
+                </p>
+
+                <p>
+                    <strong>Travel Date:</strong>
+                    15 September 2026
+                </p>
+
+                <p>
+                    <strong>Number of Persons:</strong>
+                    2
+                </p>
+
+                <p>
+                    <strong>Status:</strong>
+                    Confirmed
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =========================
+             BOOKING TABLE
+             ========================= -->
+
+        <section class="table-section">
+
+            <h2>Booking Details</h2>
+
+
+            <!--
+                This container allows the table
+                to scroll horizontally on small screens.
+            -->
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Booking ID</th>
+                            <th>Name</th>
+                            <th>Destination</th>
+                            <th>Date</th>
+                            <th>Persons</th>
+                            <th>Status</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+                            <td>BK001</td>
+                            <td>Divya</td>
+                            <td>Bengaluru</td>
+                            <td>15-09-2026</td>
+                            <td>2</td>
+                            <td>Confirmed</td>
+                        </tr>
+
+
+                        <tr>
+                            <td>BK002</td>
+                            <td>Anu</td>
+                            <td>Mysuru</td>
+                            <td>20-09-2026</td>
+                            <td>3</td>
+                            <td>Pending</td>
+                        </tr>
+
+
+                        <tr>
+                            <td>BK003</td>
+                            <td>Rahul</td>
+                            <td>Goa</td>
+                            <td>25-09-2026</td>
+                            <td>4</td>
+                            <td>Confirmed</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+</body>
+
+</html>
